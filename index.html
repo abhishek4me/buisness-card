@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abhishek - Contact Card</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .contact-card {
+            display: flex;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            max-width: 800px;
+            width: 100%;
+        }
+
+        .left-section {
+            background: linear-gradient(135deg, #6366f1, #8b5cf6);
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-width: 300px;
+            color: white;
+            text-align: center;
+        }
+
+        .profile-image {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 4px solid white;
+            margin-bottom: 20px;
+            object-fit: cover;
+        }
+
+        .name {
+            font-size: 2rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+            line-height: 1.2;
+        }
+
+        .title {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            font-weight: 300;
+        }
+
+        .right-section {
+            padding: 40px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .contact-title {
+            font-size: 1.8rem;
+            color: #6366f1;
+            font-weight: bold;
+            margin-bottom: 30px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+            padding: 10px 0;
+        }
+
+        .contact-icon {
+            width: 40px;
+            height: 40px;
+            background: #f3f4f6;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            color: #6366f1;
+            font-size: 1.2rem;
+        }
+
+        .contact-text {
+            font-size: 1rem;
+            color: #6b7280;
+            font-weight: 500;
+        }
+
+        .contact-text a {
+            color: #6b7280;
+            text-decoration: none;
+        }
+
+        .contact-text a:hover {
+            color: #6366f1;
+        }
+
+        @media (max-width: 768px) {
+            .contact-card {
+                flex-direction: column;
+                margin: 10px;
+            }
+
+            .left-section {
+                min-width: auto;
+                padding: 30px;
+            }
+
+            .right-section {
+                padding: 30px;
+            }
+
+            .name {
+                font-size: 1.5rem;
+            }
+
+            .contact-title {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="contact-card">
+        <div class="left-section">
+            <img src="https://i.ibb.co/jdJGwPZ/Abhishek-passport-size.jpg" alt="Abhishek" class="profile-image">
+            <div class="name">Abhishek</div>
+            <div class="title">Front-end Developer and<br>UI/UX Designer</div>
+        </div>
+        
+        <div class="right-section">
+            <h2 class="contact-title">Contact Details</h2>
+            
+            <div class="contact-item">
+                <div class="contact-icon">📧</div>
+                <div class="contact-text">
+                    <a href="mailto:abhishekinspired@gmail.com">abhishekinspired@gmail.com</a>
+                </div>
+            </div>
+            
+            <div class="contact-item">
+                <div class="contact-icon">📱</div>
+                <div class="contact-text">
+                    <a href="tel:+919020612658">+91 9020612658</a>
+                </div>
+            </div>
+            
+            <div class="contact-item">
+                <div class="contact-icon">📍</div>
+                <div class="contact-text">Bangalore, Karnataka</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
